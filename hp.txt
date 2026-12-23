@@ -62,12 +62,12 @@ proxies:
     ipv6: 2606:4700:110:8ae4:120c:5c33:165c:6862
     uri: https://cloudflareaccess.com
     mtu: 1280
-    udp: true
+    udp: false
     remote-dns-resolve: true
     congestion-controller: bbr
-    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
-    sni: speedtest.net
-    network: h2
+    dns: [ https://1.1.1.1/dns-query, https://8.8.8.8/dns-query ]
+    sni: consumer-masque-proxy.cloudflareclient.com
+    network: h3-l4proxy
     
   - name: "⚡️A-hamedp71-1⚡️"
     type: masque
