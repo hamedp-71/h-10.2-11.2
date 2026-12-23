@@ -54,19 +54,37 @@ dns:
 proxies:
   - name: "hp71 IPv4"
     type: masque
-    server: 162.159.198.155
-    port: 500
-    private-key: MHcCAQEEIIKmH7rtVWq8y6G4KUh4y9fMg3vYyZQFUJx2kfUGRDKRoAoGCCqGSM49AwEHoUQDQgAEj33wI8/0HZDDPo7+uWOKrZ7qAzOCG4hyhfCfJGDA3nIrgTLPHoMXU4svSGkco4htekeJsfyZCkzMeJNvIIR+zQ==
+    server: 162.159.198.41
+    port: 443
+    private-key: MHcCAQEEIJXu2o1F00FvFFDwF6nI4llUl/mVGWQOTOktxcx8ROl1oAoGCCqGSM49AwEHoUQDQgAEYou4eNkiLgipV9CYB/0NNaOhutM1nmBx2mDvBXpOAEnuGxCJfKQPNf3cG+8FwHFGtYYel8Hz8rLeNAqbqCnagA==
     public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
     ip: 172.16.0.2
-    ipv6: 2606:4700:110:8ae4:120c:5c33:165c:6862
+    ipv6: 2606:4700:110:8aeb:f14c:c11d:ba19:545b
     uri: https://cloudflareaccess.com
     mtu: 1280
     udp: true
     remote-dns-resolve: true
     congestion-controller: bbr
     dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
-    sni: www.deepseek.com
+    sni: iranva.ir
+    network: h2
+
+  - name: "hp71 IPv6"
+    type: masque
+    server: 2606:4700:103:0:b68d:787f:416a:4af9
+    port: 8443
+    private-key: MHcCAQEEIJXu2o1F00FvFFDwF6nI4llUl/mVGWQOTOktxcx8ROl1oAoGCCqGSM49AwEHoUQDQgAEYou4eNkiLgipV9CYB/0NNaOhutM1nmBx2mDvBXpOAEnuGxCJfKQPNf3cG+8FwHFGtYYel8Hz8rLeNAqbqCnagA==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8aeb:f14c:c11d:ba19:545b
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: iranva.ir
+    network: h2
     
   - name: "⚡️A-hamedp71-1⚡️"
     type: masque
