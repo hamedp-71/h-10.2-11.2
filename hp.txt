@@ -137,6 +137,135 @@ proxies:
     sni: chatgpt.com
     network: h2
 
+  - name: Kansas City via Chicago · Domain2
+    type: vless
+    server: hostelers-vocatives.freevideochats.org
+    port: 443
+    network: tcp
+    udp: true
+    uuid: c5cbb300-bb23-415b-9439-b122bf86f244
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+      short-id: ""
+      support-x25519mlkem768: true
+    client-fingerprint: chrome
+  - name: Kansas City via Chicago · IPv62
+    type: vless
+    server: 2a03:90c0:382:1::399
+    port: 443
+    network: tcp
+    udp: true
+    uuid: c5cbb300-bb23-415b-9439-b122bf86f244
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+      short-id: ""
+      support-x25519mlkem768: true
+    client-fingerprint: chrome
+  - name: Kansas City via Istanbul · Domain2
+    type: vless
+    server: sawyers-debrief.sports-streams.org
+    port: 443
+    network: tcp
+    udp: true
+    uuid: c5cbb300-bb23-415b-9439-b122bf86f244
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+      short-id: ""
+      support-x25519mlkem768: true
+    client-fingerprint: chrome
+  - name: Kansas City via Istanbul · IPv62
+    type: vless
+    server: 2a03:90c0:162:1::3af
+    port: 443
+    network: tcp
+    udp: true
+    uuid: c5cbb300-bb23-415b-9439-b122bf86f244
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+      short-id: ""
+      support-x25519mlkem768: true
+    client-fingerprint: chrome
+  - name: Kansas City via Chicago · IPv42
+    type: vless
+    server: 176.126.122.121
+    port: 443
+    network: tcp
+    udp: true
+    uuid: c5cbb300-bb23-415b-9439-b122bf86f244
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+      short-id: ""
+      support-x25519mlkem768: true
+    client-fingerprint: chrome
+  - name: Kansas City via Istanbul · IPv42
+    type: vless
+    server: 87.120.106.235
+    port: 443
+    network: tcp
+    udp: true
+    uuid: c5cbb300-bb23-415b-9439-b122bf86f244
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: play.google.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+      short-id: ""
+      support-x25519mlkem768: true
+    client-fingerprint: chrome
+  - name: "Kansas City via Chicago · Domain #22"
+    type: vless
+    server: hostelers-vocatives.freevideochats.org
+    port: 443
+    network: tcp
+    udp: true
+    uuid: c5cbb300-bb23-415b-9439-b122bf86f244
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: www.samsung.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+      short-id: ""
+      support-x25519mlkem768: true
+    client-fingerprint: chrome
+  - name: "Kansas City via Chicago · Domain #32"
+    type: vless
+    server: hostelers-vocatives.freevideochats.org
+    port: 443
+    network: tcp
+    udp: true
+    uuid: c5cbb300-bb23-415b-9439-b122bf86f244
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: blog.worldoftanks.eu
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+      short-id: ""
+      support-x25519mlkem768: true
+    client-fingerprint: chrome
+
   - name: Kansas City via Istanbul · Domain1
     type: vless
     server: sawyers-debrief.sports-streams.org
