@@ -52,6 +52,40 @@ dns:
     - speedtest.cros.wr.pvp.net
 
 proxies:
+  - name: "hp71- IPv4"
+    type: masque
+    server: 162.159.198.100
+    port: 4443
+    private-key: MHcCAQEEIE0Z2K9bTaNkLjXISwooL85wdZsKL8im+gqZKqEKoACPoAoGCCqGSM49AwEHoUQDQgAE2KgDN5WYIB/FR85IlHpWDNrLe1vF8f4A9Ypfgmj9RcrvR0zMf+kvkuskoIN6ZxCB66HwOdFDZtvLqtAGDkw0Rg==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8d4c:a9de:c1c:2d1c:5e00
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: iranva.ir
+    network: h2
+
+  - name: "hp71- IPv6"
+    type: masque
+    server: 2606:4700:103:0:e070:7045:a36c:c407
+    port: 443
+    private-key: MHcCAQEEIE0Z2K9bTaNkLjXISwooL85wdZsKL8im+gqZKqEKoACPoAoGCCqGSM49AwEHoUQDQgAE2KgDN5WYIB/FR85IlHpWDNrLe1vF8f4A9Ypfgmj9RcrvR0zMf+kvkuskoIN6ZxCB66HwOdFDZtvLqtAGDkw0Rg==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8d4c:a9de:c1c:2d1c:5e00
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: iranva.ir
+    network: h2
+    
   - name: "hp71 IPv4"
     type: masque
     server: 162.159.198.41
