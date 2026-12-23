@@ -137,7 +137,7 @@ proxies:
     sni: chatgpt.com
     network: h2
 
-  - name: Kansas City via Istanbul · Domain
+  - name: Kansas City via Istanbul · Domain1
     type: vless
     server: sawyers-debrief.sports-streams.org
     port: 443
@@ -153,7 +153,7 @@ proxies:
       short-id: ""
       support-x25519mlkem768: true
     client-fingerprint: chrome
-  - name: Kansas City via Istanbul · IPv6
+  - name: Kansas City via Istanbul · IPv61
     type: vless
     server: 2a03:90c0:162:1::3af
     port: 443
@@ -169,7 +169,7 @@ proxies:
       short-id: ""
       support-x25519mlkem768: true
     client-fingerprint: chrome
-  - name: Kansas City via Chicago · Domain
+  - name: Kansas City via Chicago · Domain1
     type: vless
     server: hostelers-vocatives.freevideochats.org
     port: 443
@@ -185,7 +185,7 @@ proxies:
       short-id: ""
       support-x25519mlkem768: true
     client-fingerprint: chrome
-  - name: Kansas City via Chicago · IPv6
+  - name: Kansas City via Chicago · IPv61
     type: vless
     server: 2a03:90c0:382:1::399
     port: 443
@@ -201,7 +201,7 @@ proxies:
       short-id: ""
       support-x25519mlkem768: true
     client-fingerprint: chrome
-  - name: Kansas City via Istanbul · IPv4
+  - name: Kansas City via Istanbul · IPv41
     type: vless
     server: 87.120.106.235
     port: 443
@@ -217,7 +217,7 @@ proxies:
       short-id: ""
       support-x25519mlkem768: true
     client-fingerprint: chrome
-  - name: Kansas City via Chicago · IPv4
+  - name: Kansas City via Chicago · IPv41
     type: vless
     server: 176.126.122.121
     port: 443
@@ -233,7 +233,7 @@ proxies:
       short-id: ""
       support-x25519mlkem768: true
     client-fingerprint: chrome
-  - name: "Kansas City via Istanbul · Domain #2"
+  - name: "Kansas City via Istanbul · Domain #2"1
     type: vless
     server: sawyers-debrief.sports-streams.org
     port: 443
@@ -249,7 +249,7 @@ proxies:
       short-id: ""
       support-x25519mlkem768: true
     client-fingerprint: chrome
-  - name: "Kansas City via Istanbul · Domain #3"
+  - name: "Kansas City via Istanbul · Domain #3"1
     type: vless
     server: sawyers-debrief.sports-streams.org
     port: 443
