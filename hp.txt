@@ -52,23 +52,23 @@ dns:
     - speedtest.cros.wr.pvp.net
 
 proxies:
-  - name: "⚡️A-hamedp71-5⚡️"
+  - name: "hp71 IPv4"
     type: masque
-    server: 162.159.198.179
-    port: 1701
-    private-key: MHcCAQEEIF5SrTAduGnVhMLnZDUvOI4yeEUT2dNQ5VfHx/vKI/yjoAoGCCqGSM49AwEHoUQDQgAE5pNFCd/iyd3uyxn0/saW634pi5abKPd7xkUGHjBztr8T9LagWa0PJA8n1kiFhALixoMVQhzxrD5yOpDzJ7/h0g==
+    server: 162.159.198.155
+    port: 500
+    private-key: MHcCAQEEIIKmH7rtVWq8y6G4KUh4y9fMg3vYyZQFUJx2kfUGRDKRoAoGCCqGSM49AwEHoUQDQgAEj33wI8/0HZDDPo7+uWOKrZ7qAzOCG4hyhfCfJGDA3nIrgTLPHoMXU4svSGkco4htekeJsfyZCkzMeJNvIIR+zQ==
     public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
     ip: 172.16.0.2
-    ipv6: 2606:4700:110:81a2:8cdc:d09b:c450:9249
+    ipv6: 2606:4700:110:8ae4:120c:5c33:165c:6862
     uri: https://cloudflareaccess.com
     mtu: 1280
     udp: true
     remote-dns-resolve: true
     congestion-controller: bbr
     dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
-    sni: grok.com
+    sni: speedtest.net
     network: h2
-
+    
   - name: "⚡️A-hamedp71-1⚡️"
     type: masque
     server: 162.159.198.134
@@ -77,23 +77,6 @@ proxies:
     public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
     ip: 172.16.0.2
     ipv6: 2606:4700:110:8c09:f7ec:dd00:5a24:1adb
-    uri: https://cloudflareaccess.com
-    mtu: 1280
-    udp: true
-    remote-dns-resolve: true
-    congestion-controller: bbr
-    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
-    sni: chatgpt.com
-    network: h2
-
-  - name: "⚡️A-hamedp71-2⚡️"
-    type: masque
-    server: 162.159.198.217
-    port: 4500
-    private-key: MHcCAQEEIIpycakuVAIY9/Sd0Q7esRnpNUvnYkOnI1QNi8AKAMZ5oAoGCCqGSM49AwEHoUQDQgAEo+qQlQOqu7Ujm/Yev+iljeYFuMbPCeidbvOyQIHNQhtfZIqRdXmczVdfKHW/9GFJwpRrNNoFVlpqstSNIwPrnA==
-    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-    ip: 172.16.0.2
-    ipv6: 2606:4700:110:8e4d:2cba:18a1:a281:8eac
     uri: https://cloudflareaccess.com
     mtu: 1280
     udp: true
